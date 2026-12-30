@@ -12,11 +12,11 @@ import {
   Shirt,
   ShoppingBag,
 } from "lucide-react";
-import { copy, meta, covers, preview, fabric, steps } from "./data";
+import { copy, meta, fabric, steps } from "./data";
 import words from "./data/words.json";
 import { pictures } from "./database";
 export const dynamic = "force-dynamic";
-import { collections } from "./site";
+import "./home-shop.css";
 import { Photo, Visit } from "./shared";
 export const metadata = meta("home");
 
@@ -76,61 +76,67 @@ function Hero() {
   );
 }
 
-async function Cards({ gallery = false }) {
+const categories = [
+  ["Koti", "/koti/", "koti", "koti-wine-with-kurta"],
+  ["Formal Wear", "/formal-wear/", "formal-wear", "formal-shirt-sky-blue"],
+  ["Casual Wear", "/gallery/?category=casual-wear#references", "casual-wear", "shirt-sage-pleats"],
+  ["Blazers & Suits", "/suits-blazers/", "suits-blazers", "suit-navy-double-tie"],
+  ["Ethnic Wear", "/traditional-wear/", "traditional-wear", "kurta-olive"],
+];
+const occasions = [
+  ["Wedding", "/jodhpuri-sherwani/", "jodhpuri-sherwani", "jodhpuri-suit-beige"],
+  ["Festival", "/colours/#gujarat", "traditional-wear", "kurta-rose-border"],
+  ["Office", "/colours/#work", "suits-blazers", "suit-navy-windowpane-vest"],
+  ["Weekends", "/colours/#weekend", "casual-wear", "shirt-maroon-stripe"],
+];
+
+async function Shop() {
   const photos = await pictures();
   return (
-    <div className={gallery ? "lookbook" : "collection-grid"}>
-      {(gallery ? preview : covers).map((name, i) => {
-        const matching = photos.find(
-          (p) =>
-            p.src.endsWith("/" + name + ".webp") ||
-            p.src.endsWith("/" + name + ".jpeg"),
-        );
-        const photo = gallery
-          ? (photos.filter((p) => p.src.startsWith("http"))[i] ??
-            matching ??
-            photos[i])
-          : (matching ??
-            photos.find((p) => p.category === collections[i][1].slice(1, -1)));
-        if (!photo) return null;
-        const [label, url] = collections[i];
-        return (
-          <a
-            key={name}
-            href={
-              gallery
-                ? "/gallery/?category=" +
-                  encodeURIComponent(photo.category) +
-                  "#references"
-                : url
-            }
-          >
-            <div className="frame">
-              <Image
-                unoptimized={photo.src.startsWith("http")}
-                src={photo.src}
-                width={photo.width}
-                height={photo.height}
-                sizes="(min-width:1024px) 25vw, (min-width:640px) 33vw, 80vw"
-                alt={photo.alt}
-              />
+    <>
+      {[categories, occasions].map((group, index) => (
+        <section key={index} className={index ? "shop-occasion" : "band shop-category"}>
+          <div className="wrap">
+            <div className="row-heading">
+              <h2>Shop by {index ? "Occasion" : "Category"}</h2>
+              <a className="text-link" href={index ? "/colours/" : "/gallery/"}>
+                {index ? "Colour guide" : "View gallery"} <ArrowUpRight size={18} />
+              </a>
             </div>
-            {gallery && (
-              <span className="look-caption">
-                {photo.alt}
-                <ArrowUpRight size={18} />
-              </span>
-            )}
-            {!gallery && (
-              <span>
-                {label}
-                <ArrowUpRight aria-hidden size={18} />
-              </span>
-            )}
-          </a>
-        );
-      })}
-    </div>
+            <div className="shop-grid">
+              {group.map(([label, href, category, name]) => {
+                const choices = photos.filter((photo) => photo.category === category);
+                const photo = choices.find((item) => item.src.split("/").pop()?.split(".")[0] === name) ?? choices[0];
+                return (
+                  <a key={label} href={href}>
+                    <div className="shop-frame">
+                      {photo && <Image
+                        fill
+                        unoptimized={photo.src.startsWith("http")}
+                        src={photo.src}
+                        sizes="(max-width: 800px) 46vw, 24vw"
+                        alt={photo.alt}
+                      />}
+                    </div>
+                    <span>{label}<ArrowUpRight aria-hidden size={18} /></span>
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      ))}
+      <section className="cloth shop-visit">
+        <div className="wrap flex flex-wrap items-center justify-between gap-6">
+          <div>
+            <div className="eyebrow">Naranpura, Ahmedabad</div>
+            <h2>Have a look in mind?</h2>
+            <p className="mt-3">Bring a photo to the showroom. We’ll help you choose the fabric and fit.</p>
+          </div>
+          <a className="cta" href="/contact/#booking">Plan your visit <ArrowUpRight size={19} /></a>
+        </div>
+      </section>
+    </>
   );
 }
 const icons = [Layers, Ruler, Shirt, ShoppingBag];
@@ -141,7 +147,7 @@ export default function Home() {
     brandText,
     fit,
     fitText,
-    wardrobe,
+    ,
     ,
     ,
     ,
@@ -152,30 +158,7 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <section className="band">
-        <div className="wrap">
-          <div className="eyebrow">Collections</div>
-          <div className="row-heading">
-            <h2>{wardrobe}</h2>
-            <a href="/collections/" className="text-link">
-              All collections <ArrowUpRight size={18} />
-            </a>
-          </div>
-          <Cards />
-        </div>
-      </section>
-      <section className="wrap">
-        <div className="row-heading">
-          <div>
-            <div className="eyebrow">Style inspiration</div>
-            <h2>{copy.gallery.heading}</h2>
-          </div>
-          <a href="/gallery/" className="text-link">
-            Gallery <ArrowUpRight size={20} />
-          </a>
-        </div>
-        <Cards gallery />
-      </section>
+      <Shop />
       <Palette page="home" />
       <Feature page="home" />
       <section className="cloth">
