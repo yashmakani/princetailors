@@ -1,0 +1,284 @@
+{
+  "suits-blazers": {
+    "label": "Suits & Blazers",
+    "title": "Suit & Blazer Stitching in Ahmedabad | A. Prince Tailors",
+    "description": "Custom suits and blazers stitched in Naranpura, Ahmedabad. Choose from leading fabric brands and get a fit made to your measurements.",
+    "heading": "Custom Suits & Blazers in Ahmedabad",
+    "intro": "A good suit changes how you carry yourself. We cut and stitch yours around your frame, so it looks composed from the first meeting to the last photograph.",
+    "panels": [
+      {
+        "name": "Suits",
+        "lines": [
+          "Two-piece: a clean, dependable choice for office, interviews and formal dinners.",
+          "Three-piece: the added waistcoat brings structure and presence to receptions and special occasions."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Blazers",
+        "lines": [
+          "Pair one with trousers for work or with chinos for an evening out. It is an easy way to look put together without wearing a full suit."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Choosing your fabric",
+        "lines": [
+          "Explore Raymond, Reid & Taylor, OCM, Digjam and other brands. For warm months, ask about lighter, breathable fabrics. For winter functions, richer weaves and deeper shades work well."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Details that make it yours",
+        "lines": [
+          "Think about lapel style, button count, pockets, vents and lining. Tell us where you will wear it, and we will help you decide."
+        ],
+        "ordered": false
+      }
+    ],
+    "faq": [
+      [
+        "How long does stitching take",
+        "It depends on the garment. Generally 5-7 working days."
+      ],
+      [
+        "Can I order suits for my team",
+        "Yes, we take bulk and corporate orders."
+      ],
+      ["When can I visit", "Monday to Saturday, 9 AM to 9 PM."]
+    ]
+  },
+  "jodhpuri-sherwani": {
+    "label": "Jodhpuri & Sherwani",
+    "title": "Jodhpuri Suit & Sherwani Stitching Ahmedabad | A. Prince Tailors",
+    "description": "Custom Jodhpuri suits and sherwani for men, stitched in Naranpura, Ahmedabad. Quality fabrics and a fit made to your measurements.",
+    "heading": "Jodhpuri Suits & Sherwani in Ahmedabad",
+    "intro": "Some occasions call for more than a regular suit. Our Jodhpuri suits and sherwani bring Indian character together with a sharp, personal fit.",
+    "panels": [
+      {
+        "name": "Jodhpuri suits",
+        "lines": [
+          "The closed, stand-up collar gives a clean and dignified look without needing a tie. It suits receptions, family functions, festive evenings and formal events."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Sherwani",
+        "lines": [
+          "Longer and richer in presence, a sherwani is made for days that deserve a grand entrance. Keep it subtle with a plain weave, or go festive with texture and detailing."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Which one should you choose?",
+        "lines": [
+          "Jodhpuri: crisp, comfortable and easy to carry through a long evening.",
+          "Sherwani: traditional and statement-making, ideal for ceremonies."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Made around you",
+        "lines": [
+          "Choose your fabric and colour, then talk to us about collar, buttons, length and bottom wear. We take your measurements so the shoulders sit right and the garment falls cleanly."
+        ],
+        "ordered": false
+      }
+    ],
+    "faq": [
+      [
+        "How early should I visit",
+        "Generally 5-7 working days, but detailed garments may need longer. Visit well before your function."
+      ],
+      ["Can we order as a group", "Yes, we take bulk orders."]
+    ]
+  },
+  "koti": {
+    "label": "Koti",
+    "title": "Koti Stitching for Men in Ahmedabad | A. Prince Tailors",
+    "description": "Modi koti, Nehru jacket, waistcoat and designer koti stitched in Naranpura, Ahmedabad. Bring your own reference design.",
+    "heading": "Men's Koti Stitching in Ahmedabad",
+    "intro": "One koti can turn a simple kurta or shirt into a complete look. Choose a classic style or bring us the design you have in mind.",
+    "panels": [
+      {
+        "name": "Styles to choose from",
+        "lines": [
+          "Modi koti: neat, short-collared and easy to wear over a kurta.",
+          "Nehru jacket: a structured option for functions and formal gatherings.",
+          "Waistcoat: a smart layer for a shirt, trousers or three-piece suit.",
+          "Designer and festive koti: prints, textures and richer fabrics for celebrations."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Have a design in mind?",
+        "lines": [
+          "Show us a photo, a screenshot or a garment you like. We will discuss fabric, collar, buttons and pockets, then stitch it to your measurements. The final look can vary with the fabric."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Colour pairing ideas",
+        "lines": [
+          "A dark koti over a white kurta is a safe classic. For daytime, try beige, grey or soft pastels. For evenings, navy, maroon or black."
+        ],
+        "ordered": false
+      }
+    ],
+    "faq": [
+      [
+        "My style is not listed. Can you make it",
+        "We stitch all kinds of koti styles. Share your reference."
+      ],
+      [
+        "How long will it take",
+        "Generally 5-7 working days, depending on the design."
+      ],
+      ["Matching koti for a group", "Yes, we take bulk orders."]
+    ]
+  },
+  "traditional-wear": {
+    "label": "Traditional Wear",
+    "title": "Kurta, Jabbha-Lengha & Dhoti in Ahmedabad | A. Prince Tailors",
+    "description": "Custom kurta and jabbha-lengha stitching, plus in-house made ready-to-wear dhoti, in Naranpura, Ahmedabad.",
+    "heading": "Men's Traditional Wear in Ahmedabad",
+    "intro": "From a quiet morning puja to a lively wedding evening, traditional wear should feel as good as it looks.",
+    "panels": [
+      {
+        "name": "Kurta",
+        "lines": [
+          "Keep it plain for everyday elegance or add detail for festive days. Choose the fabric, collar, length and fit you like."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Jabbha-lengha",
+        "lines": [
+          "A comfortable, timeless set for festivals and family functions, stitched to your measurements."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Ready-to-wear dhoti",
+        "lines": [
+          "All the grace of a dhoti, without the struggle of draping it. Ours are made in-house, not bought from the market, so we look after the fabric and finishing ourselves."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Complete your look",
+        "lines": [
+          "Simple: white kurta with matching lengha",
+          "Festive: kurta, dhoti and designer koti",
+          "Formal function: plain kurta with a dark Nehru jacket"
+        ],
+        "ordered": false
+      }
+    ],
+    "faq": [
+      ["How long does custom stitching take", "Generally 5-7 working days."],
+      [
+        "Can I buy a dhoti without waiting",
+        "Ask us about ready sizes and colours in stock."
+      ]
+    ]
+  },
+  "formal-wear": {
+    "label": "Formal Wear",
+    "title": "Formal Wear Stitching for Men in Ahmedabad | A. Prince Tailors",
+    "description": "Custom formal shirts and trousers stitched in Naranpura, Ahmedabad. Leading fabric brands and a fit made for long working days.",
+    "heading": "Men's Formal Wear in Ahmedabad",
+    "intro": "You wear your office clothes for hours at a stretch. They should stay neat and feel comfortable from the morning meeting to the journey home.",
+    "panels": [
+      {
+        "name": "Formal shirts",
+        "lines": [
+          "Choose a crisp white, a quiet stripe or a confident check. Pick your collar, cuffs, pocket and fit, and we stitch the shirt to your measurements."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Formal trousers",
+        "lines": [
+          "A good trouser sits comfortably at the waist and falls cleanly to the shoe. Choose flat-front or pleated, slim or relaxed."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Fabrics for daily wear",
+        "lines": [
+          "Choose from Raymond, Arvind, Donear, OCM and other brands. We can help you compare comfort, care and durability."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Build your work wardrobe",
+        "lines": [
+          "Start with white and light blue shirts, then add navy, grey and black trousers."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Pricing and time",
+        "lines": [
+          "Formal wear stitching starts from ₹1,999. Generally 5-7 working days."
+        ],
+        "ordered": false
+      }
+    ],
+    "faq": [
+      [
+        "Can you match the fit of my favourite shirt",
+        "Bring it along. We will use it as a reference and check your measurements too."
+      ],
+      ["Do you make office uniforms", "Yes, we take bulk and corporate orders."]
+    ]
+  },
+  "corporate-uniforms": {
+    "label": "Corporate & Bulk",
+    "title": "Corporate Uniform & Bulk Stitching in Ahmedabad | A. Prince Tailors",
+    "description": "Bulk and corporate menswear stitching from Naranpura, Ahmedabad. Consistent fitting, quality fabrics and dispatch on the agreed date.",
+    "heading": "Corporate Uniforms & Bulk Orders in Ahmedabad",
+    "intro": "A well-dressed team makes an impression before anyone speaks. We stitch uniforms and group orders that look consistent and still fit each person properly.",
+    "panels": [
+      {
+        "name": "What we can stitch",
+        "lines": [
+          "Shirts, trousers, blazers, suits, koti and kurta sets for staff, events and functions."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "Who it is for",
+        "lines": [
+          "Offices and showrooms, hotels and service teams, institutions, family functions and group events."
+        ],
+        "ordered": false
+      },
+      {
+        "name": "How it works",
+        "lines": [
+          "Tell us garments, quantity and date.",
+          "Choose fabric and design.",
+          "We record sizes for your team.",
+          "Stitching and dispatch on the agreed schedule."
+        ],
+        "ordered": true
+      },
+      {
+        "name": "Why work with us",
+        "lines": [
+          "We have been at this since 1987. Quality fabric, careful fitting and keeping our commitment matter on every order."
+        ],
+        "ordered": false
+      }
+    ],
+    "faq": [
+      [
+        "How long does a bulk order take",
+        "It depends on quantity and design. We confirm the date when you order."
+      ],
+      ["Is there a minimum quantity", "Contact us with your requirement."]
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+insert into auth.users values ('00000000-0000-0000-0000-000000000001');
+insert into private.shop_owner (user_id) select id from auth.users;
+set role authenticated;
+set test.uid='00000000-0000-0000-0000-000000000001';
+update public.categories set hidden=true where id='koti';
+update public.types set hidden=true where id='kurta';
+update public.designs set hidden=true where code='AP-111';
+select count(*) as owner_count from public.designs;
+insert into storage.objects values ('designs','secret.webp');
+set test.uid='00000000-0000-0000-0000-000000000002';
+do $$begin
+ if exists(select from public.designs where category='koti' or garment='kurta' or hidden) then raise exception 'visibility'; end if;
+ if exists(select from storage.objects) then raise exception 'storage'; end if;
+ delete from public.designs;
+ if found then raise exception 'delete';end if;
+ begin insert into public.types(name) values ('Other'); raise exception 'insert';exception when insufficient_privilege then null;end;
+end$$;
+set role anon;
+select count(*) as public_count from public.designs;
+reset role;

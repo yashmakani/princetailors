@@ -1,0 +1,890 @@
+[
+  {
+    "src": "/images/koti/koti-wine-with-kurta.webp",
+    "category": "koti",
+    "alt": "Koti wine with kurta",
+    "width": 540,
+    "height": 720,
+    "temporary": false
+  },
+  {
+    "src": "/images/koti/koti-navy-with-kurta.webp",
+    "category": "koti",
+    "alt": "Koti navy with kurta",
+    "width": 540,
+    "height": 720,
+    "temporary": false
+  },
+  {
+    "src": "/images/koti/koti-maroon-with-kurta.webp",
+    "category": "koti",
+    "alt": "Koti maroon with kurta",
+    "width": 540,
+    "height": 720,
+    "temporary": false
+  },
+  {
+    "src": "/images/koti/koti-black-with-kurta.webp",
+    "category": "koti",
+    "alt": "Koti black with kurta",
+    "width": 540,
+    "height": 720,
+    "temporary": false
+  },
+  {
+    "src": "/images/traditional-wear/kurta-brown.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta brown",
+    "width": 540,
+    "height": 720,
+    "temporary": false
+  },
+  {
+    "src": "/images/traditional-wear/kurta-blue-print.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta blue print",
+    "width": 540,
+    "height": 720,
+    "temporary": false
+  },
+  {
+    "src": "/images/traditional-wear/kurta-mustard.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta mustard",
+    "width": 540,
+    "height": 720,
+    "temporary": false
+  },
+  {
+    "src": "/images/traditional-wear/kurta-olive.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta olive",
+    "width": 540,
+    "height": 720,
+    "temporary": false
+  },
+  {
+    "src": "/images/traditional-wear/kurta-blue.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta blue",
+    "width": 540,
+    "height": 720,
+    "temporary": false
+  },
+  {
+    "src": "/images/traditional-wear/kurta-orange.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta orange",
+    "width": 540,
+    "height": 720,
+    "temporary": false
+  },
+  {
+    "src": "/images/traditional-wear/kurta-pink.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta pink",
+    "width": 540,
+    "height": 720,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-maroon.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt maroon",
+    "width": 533,
+    "height": 533,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-olive.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt olive",
+    "width": 533,
+    "height": 710,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-navy-check.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt navy check",
+    "width": 533,
+    "height": 533,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-aqua.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt aqua",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-white-dotted.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt white dotted",
+    "width": 533,
+    "height": 710,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-sky-blue.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt sky blue",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-blue-check.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt blue check",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-blue-checked.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt blue checked",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-lilac.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt lilac",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-light-blue.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt light blue",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-blue.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt blue",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-white.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt white",
+    "width": 533,
+    "height": 710,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-light-pink.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt light pink",
+    "width": 533,
+    "height": 710,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-pink.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt pink",
+    "width": 533,
+    "height": 710,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-white-striped.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt white striped",
+    "width": 533,
+    "height": 710,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-cream.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt cream",
+    "width": 533,
+    "height": 710,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-green.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt green",
+    "width": 533,
+    "height": 710,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-white-printed.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt white printed",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-grey.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt grey",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-teal.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt teal",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-grey-striped.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt grey striped",
+    "width": 533,
+    "height": 710,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-sky.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt sky",
+    "width": 533,
+    "height": 710,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-mauve.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt mauve",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-powder-blue.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt powder blue",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-mint.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt mint",
+    "width": 533,
+    "height": 710,
+    "temporary": false
+  },
+  {
+    "src": "/images/formal-wear/formal-shirt-lilac-striped.webp",
+    "category": "formal-wear",
+    "alt": "Formal shirt lilac striped",
+    "width": 533,
+    "height": 711,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-beige.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit beige",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-black.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit black",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-charcoal.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit charcoal",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-navy.webp",
+    "category": "suits-blazers",
+    "alt": "Suit navy",
+    "width": 900,
+    "height": 1125,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-navy.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit navy",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-blue-tuxedo.webp",
+    "category": "suits-blazers",
+    "alt": "Suit blue tuxedo",
+    "width": 1120,
+    "height": 1400,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-beige.webp",
+    "category": "suits-blazers",
+    "alt": "Suit beige",
+    "width": 900,
+    "height": 1125,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-floral-velvet.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit floral velvet",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/blazer-grey-double-breasted.webp",
+    "category": "suits-blazers",
+    "alt": "Blazer grey double breasted",
+    "width": 1333,
+    "height": 2000,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-olive.webp",
+    "category": "suits-blazers",
+    "alt": "Suit olive",
+    "width": 701,
+    "height": 1024,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-grey-tweed-3-piece.webp",
+    "category": "suits-blazers",
+    "alt": "Suit grey tweed three piece",
+    "width": 1080,
+    "height": 1350,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-grey.webp",
+    "category": "suits-blazers",
+    "alt": "Suit grey",
+    "width": 900,
+    "height": 1125,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-navy-group.webp",
+    "category": "suits-blazers",
+    "alt": "Suit navy group",
+    "width": 900,
+    "height": 1125,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/blazer-grey-check.webp",
+    "category": "suits-blazers",
+    "alt": "Blazer grey check",
+    "width": 925,
+    "height": 1400,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-charcoal-pinstripe.webp",
+    "category": "suits-blazers",
+    "alt": "Suit charcoal pinstripe",
+    "width": 1080,
+    "height": 1350,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-light-beige-linen.webp",
+    "category": "suits-blazers",
+    "alt": "Suit light beige linen",
+    "width": 1600,
+    "height": 2000,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-black-closeup.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit black closeup",
+    "width": 1430,
+    "height": 1430,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-grey-check-double-breasted.webp",
+    "category": "suits-blazers",
+    "alt": "Suit grey check double breasted",
+    "width": 1600,
+    "height": 2000,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-navy-and-beige.webp",
+    "category": "suits-blazers",
+    "alt": "Suit navy and beige",
+    "width": 720,
+    "height": 1080,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-cream.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit cream",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-peach.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit peach",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-light-pink.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit light pink",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/blazer-royal-blue.webp",
+    "category": "suits-blazers",
+    "alt": "Blazer royal blue",
+    "width": 1600,
+    "height": 2000,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-royal-blue-velvet.webp",
+    "category": "suits-blazers",
+    "alt": "Suit royal blue velvet",
+    "width": 1080,
+    "height": 1350,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-black-textured.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit black textured",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-black-plain.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit black plain",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-blue.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit blue",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-dark-navy.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit dark navy",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-maroon-velvet.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit maroon velvet",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-grey.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit grey",
+    "width": 370,
+    "height": 520,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-brown-check.webp",
+    "category": "suits-blazers",
+    "alt": "Suit brown check",
+    "width": 1080,
+    "height": 1620,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-light-grey-check.webp",
+    "category": "suits-blazers",
+    "alt": "Suit light grey check",
+    "width": 960,
+    "height": 1280,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-navy-tuxedo.webp",
+    "category": "suits-blazers",
+    "alt": "Suit navy tuxedo",
+    "width": 900,
+    "height": 1125,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-beige-3-piece.webp",
+    "category": "suits-blazers",
+    "alt": "Suit beige three piece",
+    "width": 738,
+    "height": 1080,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-green-3-piece.webp",
+    "category": "suits-blazers",
+    "alt": "Suit green three piece",
+    "width": 1400,
+    "height": 1400,
+    "temporary": false
+  },
+  {
+    "src": "/images/suits-blazers/suit-white-linen.webp",
+    "category": "suits-blazers",
+    "alt": "Suit white linen",
+    "width": 1600,
+    "height": 2000,
+    "temporary": false
+  },
+  {
+    "src": "/images/traditional-wear/kurta-cream-printed.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta cream printed",
+    "width": 736,
+    "height": 934,
+    "temporary": true
+  },
+  {
+    "src": "/images/traditional-wear/kurta-yellow-embroidered.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta yellow embroidered",
+    "width": 736,
+    "height": 1309,
+    "temporary": true
+  },
+  {
+    "src": "/images/traditional-wear/kurta-white.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta white",
+    "width": 736,
+    "height": 893,
+    "temporary": true
+  },
+  {
+    "src": "/images/traditional-wear/kurta-white-short.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta white short",
+    "width": 736,
+    "height": 1289,
+    "temporary": true
+  },
+  {
+    "src": "/images/traditional-wear/kurta-navy-with-stole.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta navy with stole",
+    "width": 736,
+    "height": 981,
+    "temporary": true
+  },
+  {
+    "src": "/images/traditional-wear/kurta-sage-green.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta sage green",
+    "width": 735,
+    "height": 1105,
+    "temporary": true
+  },
+  {
+    "src": "/images/traditional-wear/kurta-striped.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta striped",
+    "width": 559,
+    "height": 839,
+    "temporary": true
+  },
+  {
+    "src": "/images/traditional-wear/kurta-red.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta red",
+    "width": 736,
+    "height": 920,
+    "temporary": true
+  },
+  {
+    "src": "/images/traditional-wear/kurta-white-festive.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta white festive",
+    "width": 736,
+    "height": 1349,
+    "temporary": true
+  },
+  {
+    "src": "/images/traditional-wear/kurta-beige.webp",
+    "category": "traditional-wear",
+    "alt": "Kurta beige",
+    "width": 575,
+    "height": 863,
+    "temporary": true
+  },
+  {
+    "src": "/images/traditional-wear/dhoti-cream.webp",
+    "category": "traditional-wear",
+    "alt": "Dhoti cream",
+    "width": 295,
+    "height": 427,
+    "temporary": true
+  },
+  {
+    "src": "/images/traditional-wear/dhoti-red.webp",
+    "category": "traditional-wear",
+    "alt": "Dhoti red",
+    "width": 736,
+    "height": 981,
+    "temporary": true
+  },
+  {
+    "src": "/images/traditional-wear/dhoti-white-gold-border.webp",
+    "category": "traditional-wear",
+    "alt": "Dhoti white gold border",
+    "width": 450,
+    "height": 600,
+    "temporary": true
+  },
+  {
+    "src": "/images/formal-wear/shirt-cream-brown-trousers.webp",
+    "category": "formal-wear",
+    "alt": "Shirt cream brown trousers",
+    "width": 736,
+    "height": 1104,
+    "temporary": true
+  },
+  {
+    "src": "/images/formal-wear/shirt-white-brown-trousers.webp",
+    "category": "formal-wear",
+    "alt": "Shirt white brown trousers",
+    "width": 736,
+    "height": 1102,
+    "temporary": true
+  },
+  {
+    "src": "/images/formal-wear/shirt-sky-white-trousers.webp",
+    "category": "formal-wear",
+    "alt": "Shirt sky white trousers",
+    "width": 736,
+    "height": 1308,
+    "temporary": true
+  },
+  {
+    "src": "/images/formal-wear/shirt-check-navy-trousers.webp",
+    "category": "formal-wear",
+    "alt": "Shirt check navy trousers",
+    "width": 736,
+    "height": 1117,
+    "temporary": true
+  },
+  {
+    "src": "/images/formal-wear/trousers-brown-pleated.webp",
+    "category": "formal-wear",
+    "alt": "Trousers brown pleated",
+    "width": 736,
+    "height": 1407,
+    "temporary": true
+  },
+  {
+    "src": "/images/formal-wear/shirt-blue-ivory-trousers.webp",
+    "category": "formal-wear",
+    "alt": "Shirt blue ivory trousers",
+    "width": 736,
+    "height": 1104,
+    "temporary": true
+  },
+  {
+    "src": "/images/casual-wear/shirt-dark-brown.webp",
+    "category": "casual-wear",
+    "alt": "Shirt dark brown",
+    "width": 736,
+    "height": 1104,
+    "temporary": true
+  },
+  {
+    "src": "/images/casual-wear/shirt-brown-half-sleeve.webp",
+    "category": "casual-wear",
+    "alt": "Shirt brown half sleeve",
+    "width": 736,
+    "height": 1307,
+    "temporary": true
+  },
+  {
+    "src": "/images/casual-wear/shirt-rust.webp",
+    "category": "casual-wear",
+    "alt": "Shirt rust",
+    "width": 736,
+    "height": 1104,
+    "temporary": true
+  },
+  {
+    "src": "/images/casual-wear/shirt-striped-linen.webp",
+    "category": "casual-wear",
+    "alt": "Shirt striped linen",
+    "width": 736,
+    "height": 1104,
+    "temporary": true
+  },
+  {
+    "src": "/images/casual-wear/shirt-black-white-stripe.webp",
+    "category": "casual-wear",
+    "alt": "Shirt black white stripe",
+    "width": 736,
+    "height": 1001,
+    "temporary": true
+  },
+  {
+    "src": "/images/casual-wear/shirt-leaf-print.webp",
+    "category": "casual-wear",
+    "alt": "Shirt leaf print",
+    "width": 736,
+    "height": 1104,
+    "temporary": true
+  },
+  {
+    "src": "/images/casual-wear/shirt-maroon-stripe.webp",
+    "category": "casual-wear",
+    "alt": "Shirt maroon stripe",
+    "width": 736,
+    "height": 1097,
+    "temporary": true
+  },
+  {
+    "src": "/images/casual-wear/shirt-blue-linen.webp",
+    "category": "casual-wear",
+    "alt": "Shirt blue linen",
+    "width": 736,
+    "height": 1104,
+    "temporary": true
+  },
+  {
+    "src": "/images/casual-wear/shirt-blue-print.webp",
+    "category": "casual-wear",
+    "alt": "Shirt blue print",
+    "width": 736,
+    "height": 1311,
+    "temporary": true
+  },
+  {
+    "src": "/images/casual-wear/shirt-light-yellow.webp",
+    "category": "casual-wear",
+    "alt": "Shirt light yellow",
+    "width": 735,
+    "height": 1222,
+    "temporary": true
+  },
+  {
+    "src": "/images/casual-wear/shirt-blue-floral.webp",
+    "category": "casual-wear",
+    "alt": "Shirt blue floral",
+    "width": 736,
+    "height": 980,
+    "temporary": true
+  },
+  {
+    "src": "/images/jackets/overshirt-rust.webp",
+    "category": "jackets",
+    "alt": "Overshirt rust",
+    "width": 736,
+    "height": 1104,
+    "temporary": true
+  },
+  {
+    "src": "/images/jackets/overshirt-charcoal.webp",
+    "category": "jackets",
+    "alt": "Overshirt charcoal",
+    "width": 736,
+    "height": 917,
+    "temporary": true
+  },
+  {
+    "src": "/images/jackets/overshirt-beige.webp",
+    "category": "jackets",
+    "alt": "Overshirt beige",
+    "width": 736,
+    "height": 1307,
+    "temporary": true
+  },
+  {
+    "src": "/images/jackets/overshirt-navy.webp",
+    "category": "jackets",
+    "alt": "Overshirt navy",
+    "width": 736,
+    "height": 1104,
+    "temporary": true
+  },
+  {
+    "src": "/images/koti/koti-ivory.webp",
+    "category": "koti",
+    "alt": "Koti ivory",
+    "width": 736,
+    "height": 1104,
+    "temporary": true
+  },
+  {
+    "src": "/images/jodhpuri-sherwani/jodhpuri-suit-ivory.webp",
+    "category": "jodhpuri-sherwani",
+    "alt": "Jodhpuri suit ivory",
+    "width": 736,
+    "height": 1104,
+    "temporary": true
+  },
+  {
+    "src": "/images/suits-blazers/suit-white-double-breasted.webp",
+    "category": "suits-blazers",
+    "alt": "Suit white double breasted",
+    "width": 736,
+    "height": 1309,
+    "temporary": true
+  },
+  {
+    "src": "/images/suits-blazers/blazer-navy-double-breasted.webp",
+    "category": "suits-blazers",
+    "alt": "Blazer navy double breasted",
+    "width": 736,
+    "height": 1104,
+    "temporary": true
+  }
+]

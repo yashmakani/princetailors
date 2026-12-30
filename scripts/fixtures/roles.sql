@@ -1,0 +1,11 @@
+create role anon;
+create role authenticated;
+create schema auth;
+create table auth.users(id uuid primary key);
+create function auth.uid() returns uuid language sql as $$select current_setting('test.uid',true)::uuid$$;
+create schema storage;
+create table storage.buckets(id text,name text,public boolean,file_size_limit integer,allowed_mime_types text[]);
+create table storage.objects(bucket_id text,name text);
+alter table storage.objects enable row level security;
+grant usage on schema storage to authenticated,anon;
+grant all on storage.objects to authenticated,anon;

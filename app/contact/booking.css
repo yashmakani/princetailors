@@ -1,0 +1,84 @@
+.booking {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: clamp(28px, 6vw, 96px);
+  scroll-margin-top: 110px;
+  align-items: start;
+}
+.booking h2,
+.booking p {
+  margin-top: 20px;
+}
+.booking form,
+.booking [role="status"] {
+  background: #f2f5fa;
+  border-top: 4px solid #003172;
+  padding: clamp(18px, 3vw, 46px);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.booking .wide,
+.booking [role="status"] > * {
+  grid-column: 1/-1;
+}
+.booking label {
+  font-weight: 600;
+  font-size: 16px;
+  min-width: 0;
+}
+.booking input:not([hidden]),
+.booking textarea {
+  display: block;
+  margin-top: 7px;
+  width: 100%;
+  min-width: 0;
+  background: white;
+  padding: 12px;
+  border: 1px solid #00317255;
+  font-weight: 500;
+  color: #003172;
+}
+.booking [role="alert"] {
+  color: #a30f35;
+}
+@media (max-width: 900px) {
+  .booking {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 580px) {
+  .booking form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.booking select {
+  display: block;
+  margin-top: 8px;
+  padding: 14px;
+  width: 100%;
+  background: white;
+  border: 1px solid #00317255;
+}
+.modes {
+  display: flex;
+  border: 1px solid #003172;
+}
+.modes button {
+  flex: 1;
+  padding: 12px 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.modes [aria-pressed="true"] {
+  background: #003172;
+  color: white;
+}
+.booking [aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: default;
+}
+.booking a.cta {
+  white-space: normal;
+  text-align: center;
+}
