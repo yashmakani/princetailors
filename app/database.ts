@@ -1,3 +1,4 @@
+import { referencePhotos } from "./references";
 import { createClient } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
 import type { Catalog } from "./catalog";
@@ -70,5 +71,8 @@ export const published = cache(async () => {
 });
 export async function pictures() {
   const library = await published();
-  return library ? library.designs.filter((p) => p.src && !p.video) : photos;
+  return [
+    ...referencePhotos(library),
+    ...(library ? library.designs.filter((p) => p.src && !p.video) : photos),
+  ];
 }

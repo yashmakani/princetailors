@@ -1,3 +1,4 @@
+import { referencePhotos } from "../references";
 import { tags } from "./tags";
 import { Brands, Compare, Palette, Detail, Explore } from "../showroom";
 import { published } from "../database";
@@ -29,7 +30,7 @@ export default async function Page() {
     ? [["All", ""], ...library.categories.map((c) => [c.name, c.id])]
     : defaults;
   const types = new Map(library?.types.map((t) => [t.id, t.name]));
-  const items = library
+  const catalogItems = library
     ? library.designs.filter((p) => p.src).map((p) => tags(p, types))
     : all.map((p) =>
         tags(
@@ -41,6 +42,8 @@ export default async function Page() {
           types,
         ),
       );
+  const added = referencePhotos(library);
+  const items = [...added.map((p) => tags(p, types)), ...catalogItems];
   // Mix the categories while keeping the latest references first within each.
   const rows = categories
     .slice(1)
@@ -71,9 +74,20 @@ export default async function Page() {
           </div>
         </div>
       </section>
-      <section className="wrap designs">
+      <section id="references" className="wrap designs">
         <h2>Browse by garment</h2>
-        <Gallery categories={categories} items={mixed} />
+        <Gallery
+          categories={
+            added.length
+              ? [
+                  categories[0],
+                  ["New references", "new"],
+                  ...categories.slice(1),
+                ]
+              : categories
+          }
+          items={mixed}
+        />
       </section>
       <Feature page="gallery" />
       <Palette page="gallery" />

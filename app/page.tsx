@@ -81,8 +81,10 @@ async function Cards({ gallery = false }) {
   return (
     <div className={gallery ? "lookbook" : "collection-grid"}>
       {(gallery ? preview : covers).map((name, i) => {
-        const matching = photos.find((p) =>
-          p.src.endsWith("/" + name + ".webp"),
+        const matching = photos.find(
+          (p) =>
+            p.src.endsWith("/" + name + ".webp") ||
+            p.src.endsWith("/" + name + ".jpeg"),
         );
         const photo = gallery
           ? (photos.filter((p) => p.src.startsWith("http"))[i] ??
@@ -93,7 +95,16 @@ async function Cards({ gallery = false }) {
         if (!photo) return null;
         const [label, url] = collections[i];
         return (
-          <a key={name} href={gallery ? "/gallery/" : url}>
+          <a
+            key={name}
+            href={
+              gallery
+                ? "/gallery/?category=" +
+                  encodeURIComponent(photo.category) +
+                  "#references"
+                : url
+            }
+          >
             <div className="frame">
               <Image
                 unoptimized={photo.src.startsWith("http")}
@@ -155,7 +166,15 @@ export default function Home() {
       </section>
       <section className="wrap">
         <div className="row-heading">
-          <h2>{copy.gallery.heading}</h2>
+          <div>
+            <a
+              href="/gallery/?category=new#references"
+              className="eyebrow hover:underline"
+            >
+              New references ↗
+            </a>
+            <h2>{copy.gallery.heading}</h2>
+          </div>
           <a href="/gallery/" className="text-link">
             Gallery <ArrowUpRight size={20} />
           </a>

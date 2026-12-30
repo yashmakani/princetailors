@@ -1,0 +1,382 @@
+[
+  {
+    "src": "/images/koti/koti-navy-white.jpeg",
+    "category": "koti",
+    "garment": "koti",
+    "alt": "Navy short-sleeve koti over a navy kurta and white trousers",
+    "width": 736,
+    "height": 1183,
+    "pattern": "",
+    "combination": "Koti & kurta"
+  },
+  {
+    "src": "/images/jackets/jacket-brown-utility.jpeg",
+    "category": "jackets",
+    "garment": "jacket",
+    "alt": "Brown utility jacket with flap pockets and cream trousers",
+    "width": 736,
+    "height": 1029,
+    "pattern": "",
+    "combination": "Layered"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-lilac-open-jacket.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Lilac kurta and trousers with an open patterned jacket",
+    "width": 736,
+    "height": 953,
+    "pattern": "Patterned",
+    "combination": "Kurta & jacket"
+  },
+  {
+    "src": "/images/koti/koti-sage-tonal.jpeg",
+    "category": "koti",
+    "garment": "koti",
+    "alt": "Sage koti over a matching kurta and trousers",
+    "width": 736,
+    "height": 1308,
+    "pattern": "",
+    "combination": "Koti & kurta"
+  },
+  {
+    "src": "/images/casual-wear/shirt-brown-relaxed.jpeg",
+    "category": "casual-wear",
+    "garment": "shirt",
+    "alt": "Brown open-collar shirt with light beige trousers",
+    "width": 736,
+    "height": 1308,
+    "pattern": "",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-slate-blue.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Slate blue kurta with white straight trousers",
+    "width": 736,
+    "height": 981,
+    "pattern": "",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-ivory-relaxed.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Ivory kurta with loose matching trousers",
+    "width": 736,
+    "height": 1308,
+    "pattern": "",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-bronze-brown.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Brown patterned kurta with contrasting white trousers",
+    "width": 736,
+    "height": 920,
+    "pattern": "Patterned",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/casual-wear/shirt-ivory-pullover.jpeg",
+    "category": "casual-wear",
+    "garment": "shirt",
+    "alt": "Ivory pullover shirt with blue trousers",
+    "width": 736,
+    "height": 1104,
+    "pattern": "",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-red-short.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Short red kurta with pleated white trousers",
+    "width": 736,
+    "height": 981,
+    "pattern": "",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/casual-wear/shirt-rust-denim.jpeg",
+    "category": "casual-wear",
+    "garment": "shirt",
+    "alt": "Rust shirt with relaxed blue jeans",
+    "width": 736,
+    "height": 1104,
+    "pattern": "",
+    "combination": "Shirt & jeans"
+  },
+  {
+    "src": "/images/jackets/jacket-ivory-zip.jpeg",
+    "category": "jackets",
+    "garment": "jacket",
+    "alt": "Ivory zip jacket over a dark shirt and blue jeans",
+    "width": 736,
+    "height": 1308,
+    "pattern": "",
+    "combination": "Layered"
+  },
+  {
+    "src": "/images/jackets/overshirt-brown-texture.jpeg",
+    "category": "jackets",
+    "garment": "overshirt",
+    "alt": "Textured brown overshirt with a pointed collar",
+    "width": 736,
+    "height": 1104,
+    "pattern": "",
+    "combination": "Layered"
+  },
+  {
+    "src": "/images/casual-wear/shirt-rust-open.jpeg",
+    "category": "casual-wear",
+    "garment": "shirt",
+    "alt": "Rust open-collar shirt with white trousers",
+    "width": 700,
+    "height": 933,
+    "pattern": "",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/jackets/overshirt-ivory-pockets.jpeg",
+    "category": "jackets",
+    "garment": "overshirt",
+    "alt": "Ivory overshirt with twin chest pockets and matching trousers",
+    "width": 736,
+    "height": 736,
+    "pattern": "",
+    "combination": "Layered"
+  },
+  {
+    "src": "/images/formal-wear/shirt-sky-blue-pockets.jpeg",
+    "category": "formal-wear",
+    "garment": "shirt",
+    "alt": "Sky blue shirt with flap pockets and white trousers",
+    "width": 736,
+    "height": 1059,
+    "pattern": "",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/jackets/overshirt-grey-flap.jpeg",
+    "category": "jackets",
+    "garment": "overshirt",
+    "alt": "Grey overshirt with buttoned chest pockets",
+    "width": 735,
+    "height": 892,
+    "pattern": "",
+    "combination": "Layered"
+  },
+  {
+    "src": "/images/formal-wear/trousers-cream-pleat.jpeg",
+    "category": "formal-wear",
+    "garment": "trousers",
+    "alt": "Cream pleated trousers with a navy shirt",
+    "width": 533,
+    "height": 799,
+    "pattern": "",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/formal-wear/trousers-beige-tab.jpeg",
+    "category": "formal-wear",
+    "garment": "trousers",
+    "alt": "Beige high-waist trousers with a side adjuster and double button",
+    "width": 736,
+    "height": 1104,
+    "pattern": "",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/formal-wear/trousers-blue-belt.jpeg",
+    "category": "formal-wear",
+    "garment": "trousers",
+    "alt": "Blue pleated trousers with a light blue shirt and white belt",
+    "width": 736,
+    "height": 937,
+    "pattern": "",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/formal-wear/shirt-white-olive.jpeg",
+    "category": "formal-wear",
+    "garment": "shirt",
+    "alt": "White shirt paired with tailored olive trousers",
+    "width": 736,
+    "height": 1104,
+    "pattern": "",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/jackets/jacket-brown-layered.jpeg",
+    "category": "jackets",
+    "garment": "jacket",
+    "alt": "Brown jacket layered over a white shirt with beige trousers",
+    "width": 600,
+    "height": 900,
+    "pattern": "",
+    "combination": "Layered"
+  },
+  {
+    "src": "/images/casual-wear/shirt-taupe-cream.jpeg",
+    "category": "casual-wear",
+    "garment": "shirt",
+    "alt": "Taupe shirt with cream high-waisted trousers",
+    "width": 736,
+    "height": 1104,
+    "pattern": "",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/formal-wear/shirt-blue-stripe-tab.jpeg",
+    "category": "formal-wear",
+    "garment": "shirt",
+    "alt": "Blue striped shirt with ivory double-button trousers",
+    "width": 736,
+    "height": 1116,
+    "pattern": "Stripe",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-yellow-loose.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Yellow kurta with loose ivory trousers",
+    "width": 736,
+    "height": 1104,
+    "pattern": "",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-pink-floral-hem.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Pale pink kurta with a floral hem and white trousers",
+    "width": 735,
+    "height": 1103,
+    "pattern": "Floral",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/formal-wear/shirt-blue-navy.jpeg",
+    "category": "formal-wear",
+    "garment": "shirt",
+    "alt": "Light blue shirt with navy trousers and a brown belt",
+    "width": 736,
+    "height": 1104,
+    "pattern": "",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-cream-floral.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Cream floral kurta with white trousers",
+    "width": 736,
+    "height": 1308,
+    "pattern": "Floral",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-mint-pattern.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Mint green patterned kurta with white trousers",
+    "width": 735,
+    "height": 893,
+    "pattern": "Patterned",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-rose-border.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Pink kurta with a patterned border and white trousers",
+    "width": 736,
+    "height": 1308,
+    "pattern": "Patterned",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-pink-textured.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Textured pink kurta with white trousers",
+    "width": 736,
+    "height": 920,
+    "pattern": "",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/koti/koti-cream-olive.jpeg",
+    "category": "koti",
+    "garment": "koti",
+    "alt": "Cream koti with an olive kurta and loose trousers",
+    "width": 736,
+    "height": 1308,
+    "pattern": "",
+    "combination": "Koti & kurta"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-sand-cream.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Sand beige kurta with narrow cream trousers",
+    "width": 735,
+    "height": 979,
+    "pattern": "",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/koti/koti-ivory-pocket.jpeg",
+    "category": "koti",
+    "garment": "koti",
+    "alt": "Ivory band collar koti with matching kurta and pocket square",
+    "width": 736,
+    "height": 1102,
+    "pattern": "",
+    "combination": "Koti & kurta"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-pale-blue-short.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Short pale blue kurta with beige trousers",
+    "width": 736,
+    "height": 1104,
+    "pattern": "",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-blue-relaxed.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Light blue kurta with loose matching trousers",
+    "width": 735,
+    "height": 1105,
+    "pattern": "",
+    "combination": "Kurta & trousers"
+  },
+  {
+    "src": "/images/koti/koti-brown-white.jpeg",
+    "category": "koti",
+    "garment": "koti",
+    "alt": "Brown sleeveless koti over a white kurta",
+    "width": 736,
+    "height": 1308,
+    "pattern": "",
+    "combination": "Koti & kurta"
+  },
+  {
+    "src": "/images/traditional-wear/kurta-rose-rolled.jpeg",
+    "category": "traditional-wear",
+    "garment": "kurta",
+    "alt": "Rose pink kurta with rolled sleeves and white trousers",
+    "width": 736,
+    "height": 981,
+    "pattern": "",
+    "combination": "Kurta & trousers"
+  }
+]

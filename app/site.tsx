@@ -13,6 +13,7 @@ export const pages = [
   ["Collections", "/collections/"],
   ["Gallery", "/gallery/"],
   ["Colours", "/colours/"],
+  ["Fabrics", "/fabrics/"],
   ["About", "/about/"],
   ["Contact", "/contact/"],
 ];

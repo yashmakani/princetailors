@@ -1,6 +1,6 @@
 # A. Prince Tailors
 
-Next.js App Router website for the Naranpura showroom. The 12 public routes include a collections directory, six tailoring services, the gallery and colour guide. The owner manages references, fitting requests and WhatsApp click records at `/admin/`.
+Next.js App Router website for the Naranpura showroom. The 13 public routes include a collections directory, six tailoring services, the gallery, colour guide and fabric studio. The owner manages references, fitting requests and WhatsApp click records at `/admin/`.
 
 ## Run locally
 
@@ -27,3 +27,7 @@ In another terminal run `node scripts/audit.mjs`. The policy tests use an isolat
 ## Deployment
 
 Read [owner setup](docs/admin.md), [security and recovery](docs/phase-8.md) and the [launch checklist](docs/launch.md). Keep PUBLIC_LAUNCH=false until the production domain and content are approved. Configure SITE_URL before building and at runtime. The repository includes seed images and schema scripts. Live customer records and uploaded storage objects require separate backups.
+
+## Customer tools
+
+The gallery renders the entire filtered list, using lazy-loaded images. The 38 extra editorial references in app/data/references.json are managed in the repository separately from the Supabase dashboard.

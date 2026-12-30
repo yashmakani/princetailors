@@ -6,6 +6,7 @@ import { ArrowUpRight } from "lucide-react";
 import "@fontsource-variable/bricolage-grotesque/standard.css";
 import "./globals.css";
 import "./finish.css";
+import "./individual.css";
 import Header from "./header";
 import { services, pages, ContactLinks } from "./site";
 

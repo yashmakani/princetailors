@@ -24,7 +24,7 @@ function Media({ item, large = false }: { item: Look; large?: boolean }) {
         muted={!large}
         controls={large}
         autoPlay={large}
-        preload="metadata"
+        preload={large ? "metadata" : "none"}
         src={item.src}
       />
     );
@@ -50,7 +50,6 @@ export default function Gallery({
 }) {
   const [category, setCategory] = useState("");
   const [filters, setFilters] = useState(blank);
-  const [limit, setLimit] = useState(20);
   const [selected, select] = useState<Look | null>(null);
   const [missing, setMissing] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -73,7 +72,6 @@ export default function Gallery({
   }, [items, categories]);
   function change(id: string) {
     setCategory(id);
-    setLimit(20);
     setFilters(blank);
     const url = new URL(location.href);
     if (id) url.searchParams.set("category", id);
@@ -81,7 +79,13 @@ export default function Gallery({
     history.replaceState(null, "", url);
     document.querySelector(".designs")?.scrollIntoView();
   }
-  const group = items.filter((i) => !category || i.category === category);
+  const group = items.filter(
+    (i) =>
+      !category ||
+      (category === "new"
+        ? i.code.startsWith("reference-")
+        : i.category === category),
+  );
   const results = group.filter((i) =>
     keys.every(
       (k) =>
@@ -127,7 +131,6 @@ export default function Gallery({
               value={filters[k]}
               onChange={(e) => {
                 setFilters({ ...filters, [k]: e.target.value });
-                setLimit(20);
               }}
             >
               <option value="">All</option>
@@ -157,7 +160,7 @@ export default function Gallery({
         <p>No matching designs. Try a different combination.</p>
       )}
       <div className="masonry">
-        {results.slice(0, limit).map((item) => (
+        {results.map((item) => (
           <article key={item.code}>
             <button
               className="block w-full cursor-zoom-in"
@@ -177,16 +180,6 @@ export default function Gallery({
           </article>
         ))}
       </div>
-      {results.length > limit && (
-        <div className="text-center mt-8">
-          <button
-            className="cta secondary"
-            onClick={() => setLimit(limit + 20)}
-          >
-            Load more
-          </button>
-        </div>
-      )}
       <dialog
         ref={dialog}
         className="design-view"

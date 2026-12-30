@@ -9,7 +9,7 @@ async function read(path) {
 const sitemap = await read("/sitemap.xml");
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
 const paths = urls.map((url) => new URL(url).pathname);
-assert.equal(new Set(paths).size, 12);
+assert.equal(new Set(paths).size, 13);
 const robots = await read("/robots.txt");
 const preview = /Disallow: \/\s*$/.test(robots);
 if (!preview)

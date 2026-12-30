@@ -1,0 +1,99 @@
+@media (min-width: 1024px) and (max-width: 1199px) {
+  header #navigation {
+    font-size: 15px;
+    gap: 14px;
+  }
+  header #navigation > a:last-child {
+    padding-inline: 12px;
+  }
+}
+@media (min-width: 1200px) {
+  header #navigation {
+    gap: 24px;
+  }
+}
+.lab-intro {
+  padding-block: clamp(38px, 5vw, 72px);
+}
+.lab-intro p,
+.lab h2 + p {
+  margin-top: 20px;
+  max-width: 54ch;
+}
+.lab-intro img {
+  width: 100%;
+  height: clamp(188px, 24vw, 320px);
+  object-fit: cover;
+}
+.lab select {
+  width: 100%;
+  min-width: 0;
+  display: block;
+  padding: 12px;
+  margin-top: 7px;
+  border: 1px solid #00317255;
+  background: white;
+  color: #003172;
+  font-size: 16px;
+  border-radius: 2px;
+  font-weight: 500;
+}
+.lab label {
+  font-size: 16px;
+  min-width: 0;
+}
+.lab-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.lab small {
+  display: block;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.lab .fine {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 16px;
+}
+.lab .fine strong {
+  display: block;
+  margin-bottom: 4px;
+}
+.lab .options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 24px 0;
+}
+.lab .options button {
+  border: 1px solid #00317255;
+  border-radius: 30px;
+  padding: 10px 17px;
+  font-size: 16px;
+}
+.lab .options button[aria-pressed="true"] {
+  background: var(--color-navy);
+  color: white;
+}
+.lab .swatch {
+  height: 88px;
+  margin: 16px 0;
+  background-image:
+    repeating-linear-gradient(35deg, #ffffff1c 0 1px, #0001 1px 3px),
+    repeating-linear-gradient(-55deg, #fff1 0 1px, transparent 1px 3px);
+}
+@media (max-width: 680px) {
+  .lab-grid {
+    gap: 16px 12px;
+  }
+  .lab-grid.stack {
+    grid-template-columns: 1fr;
+  }
+  .lab label {
+    font-size: 15px;
+  }
+
+}

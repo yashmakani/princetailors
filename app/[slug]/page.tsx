@@ -56,9 +56,20 @@ export default async function Collection({ params }: Props) {
     covers[collections.findIndex(([, url]) => url === "/" + slug + "/")];
   const hero =
     images.find((p) => p.src.endsWith("/" + cover + ".webp")) ?? images[0];
-  const gallery = "/gallery/?category=" + category;
+  const gallery = "/gallery/?category=" + category + "#references";
   const looks = images.filter((p) => p !== hero && !p.temporary);
-  const preview = looks.length >= 4 ? looks : images;
+  const choices = looks.length >= 4 ? looks : images;
+  const recent = choices.filter((p) => p.src.endsWith(".jpeg"));
+  const other = choices.filter((p) => !p.src.endsWith(".jpeg"));
+  const preview =
+    recent.length >= 2 && other.length >= 2
+      ? [
+          recent[0],
+          other[0],
+          recent[Math.floor(recent.length / 2)],
+          other[Math.floor(other.length / 2)],
+        ]
+      : choices;
   return (
     <>
       <section className="wrap pair collection-intro">

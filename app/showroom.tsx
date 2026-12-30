@@ -12,6 +12,9 @@ export function Brands({ page }: { page: string }) {
           <div>
             <div className="eyebrow">Sola Road · Naranpura</div>
             <h2>Fabric brands in our showroom</h2>
+            <a className="text-link mt-4" href="/fabrics/">
+              Compare fabrics <ArrowUpRight size={18} />
+            </a>
           </div>
           <p>{notes[page].fabric}</p>
         </div>

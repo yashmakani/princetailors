@@ -10,7 +10,7 @@ export function tags(p: Input, types: Map<string, string>) {
     p.colours ||
     words
       .match(
-        /\b(black|navy|olive|blue|grey|green|white|pink|brown|maroon|wine|charcoal|lilac|beige|ivory|red|cream|teal|aqua|orange|yellow|peach|mustard|mauve|rust|mint)\b/g,
+        /\b(black|navy|olive|blue|grey|green|white|pink|brown|maroon|wine|charcoal|lilac|beige|ivory|red|cream|teal|aqua|orange|yellow|peach|mustard|taupe|sand|rose|bronze|mauve|rust|mint)\b/g,
       )
       ?.join(", ") ||
     "";
@@ -40,7 +40,11 @@ export function tags(p: Input, types: Map<string, string>) {
           : /with stole/.test(words)
             ? "Kurta & stole"
             : "");
-  const garment = types.get(p.garment || "") || words.split(" ")[0];
+  const garment =
+    types.get(p.garment || "") ||
+    (p.garment
+      ? p.garment.charAt(0).toUpperCase() + p.garment.slice(1)
+      : words.split(" ")[0]);
   const { code, src, alt, video, width, height, category } = p;
   return {
     code,

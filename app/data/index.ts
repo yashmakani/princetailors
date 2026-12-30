@@ -22,9 +22,9 @@ export const covers = [
 ];
 export const preview = [
   "suit-grey-tweed-3-piece",
-  "kurta-mustard",
-  "jodhpuri-suit-black",
-  "koti-navy-with-kurta",
+  "kurta-mint-pattern",
+  "shirt-white-olive",
+  "koti-cream-olive",
 ];
 export const fabric = [
   "fabrics/fabric-collection-01",
