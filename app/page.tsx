@@ -167,12 +167,7 @@ export default function Home() {
       <section className="wrap">
         <div className="row-heading">
           <div>
-            <a
-              href="/gallery/?category=new#references"
-              className="eyebrow hover:underline"
-            >
-              New references ↗
-            </a>
+            <div className="eyebrow">Style inspiration</div>
             <h2>{copy.gallery.heading}</h2>
           </div>
           <a href="/gallery/" className="text-link">

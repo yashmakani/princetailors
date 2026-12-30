@@ -79,13 +79,7 @@ export default function Gallery({
     history.replaceState(null, "", url);
     document.querySelector(".designs")?.scrollIntoView();
   }
-  const group = items.filter(
-    (i) =>
-      !category ||
-      (category === "new"
-        ? i.code.startsWith("reference-")
-        : i.category === category),
-  );
+  const group = items.filter((i) => !category || i.category === category);
   const results = group.filter((i) =>
     keys.every(
       (k) =>

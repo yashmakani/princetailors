@@ -76,18 +76,7 @@ export default async function Page() {
       </section>
       <section id="references" className="wrap designs">
         <h2>Browse by garment</h2>
-        <Gallery
-          categories={
-            added.length
-              ? [
-                  categories[0],
-                  ["New references", "new"],
-                  ...categories.slice(1),
-                ]
-              : categories
-          }
-          items={mixed}
-        />
+        <Gallery categories={categories} items={mixed} />
       </section>
       <Feature page="gallery" />
       <Palette page="gallery" />
