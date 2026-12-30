@@ -1,5 +1,215 @@
 [
   {
+    "src": "/images/suits-blazers/suit-taupe-open.jpeg",
+    "category": "suits-blazers",
+    "garment": "suit",
+    "alt": "Taupe two-piece suit with an open white shirt",
+    "width": 736,
+    "height": 1104,
+    "pattern": "Plain",
+    "combination": "Two-piece suit"
+  },
+  {
+    "src": "/images/suits-blazers/suit-navy-double-tie.jpeg",
+    "category": "suits-blazers",
+    "garment": "suit",
+    "alt": "Navy double-breasted suit with a blue shirt and striped tie",
+    "width": 736,
+    "height": 1104,
+    "pattern": "Plain",
+    "combination": "Two-piece suit"
+  },
+  {
+    "src": "/images/suits-blazers/blazer-brown-pleats.jpeg",
+    "category": "suits-blazers",
+    "garment": "blazer",
+    "alt": "Brown blazer with a white shirt and pleated beige trousers",
+    "width": 736,
+    "height": 1104,
+    "pattern": "Plain",
+    "combination": "Blazer & trousers"
+  },
+  {
+    "src": "/images/suits-blazers/blazer-sage-gold.jpeg",
+    "category": "suits-blazers",
+    "garment": "blazer",
+    "alt": "Sage green blazer with gold buttons and cream trousers",
+    "width": 736,
+    "height": 1104,
+    "pattern": "Plain",
+    "combination": "Blazer & trousers"
+  },
+  {
+    "src": "/images/suits-blazers/suit-navy-windowpane-vest.jpeg",
+    "category": "suits-blazers",
+    "garment": "suit",
+    "alt": "Navy windowpane check three-piece suit with a dotted tie",
+    "width": 736,
+    "height": 1104,
+    "pattern": "Check",
+    "combination": "Three-piece suit"
+  },
+  {
+    "src": "/images/suits-blazers/suit-charcoal-lapel-pin.jpeg",
+    "category": "suits-blazers",
+    "garment": "suit",
+    "alt": "Charcoal check suit lapel with a bronze pin and pocket square",
+    "width": 736,
+    "height": 1104,
+    "pattern": "Check",
+    "combination": "Two-piece suit"
+  },
+  {
+    "src": "/images/suits-blazers/suit-blue-open-collar.jpeg",
+    "category": "suits-blazers",
+    "garment": "suit",
+    "alt": "Light blue suit with a white open-collar shirt",
+    "width": 736,
+    "height": 920,
+    "pattern": "Plain",
+    "combination": "Two-piece suit"
+  },
+  {
+    "src": "/images/suits-blazers/suit-charcoal-rollneck.jpeg",
+    "category": "suits-blazers",
+    "garment": "suit",
+    "alt": "Charcoal check suit with a navy rollneck",
+    "width": 736,
+    "height": 1104,
+    "pattern": "Check",
+    "combination": "Two-piece suit"
+  },
+  {
+    "src": "/images/suits-blazers/suit-green-check-detail.jpeg",
+    "category": "suits-blazers",
+    "garment": "suit",
+    "alt": "Dark green check three-piece suit with a brown tie and white pocket square",
+    "width": 736,
+    "height": 1104,
+    "pattern": "Check",
+    "combination": "Three-piece suit"
+  },
+  {
+    "src": "/images/jackets/jacket-wine-safari.jpeg",
+    "category": "jackets",
+    "garment": "jacket",
+    "alt": "Wine safari jacket with flap pockets and white trousers",
+    "width": 735,
+    "height": 1103,
+    "pattern": "Plain",
+    "combination": "Layered"
+  },
+  {
+    "src": "/images/suits-blazers/blazer-grey-herringbone-tie.jpeg",
+    "category": "suits-blazers",
+    "garment": "blazer",
+    "alt": "Grey herringbone blazer with a paisley tie and cream trousers",
+    "width": 563,
+    "height": 917,
+    "pattern": "Herringbone",
+    "combination": "Blazer & trousers"
+  },
+  {
+    "src": "/images/suits-blazers/suit-ivory-brown-shirt.jpeg",
+    "category": "suits-blazers",
+    "garment": "suit",
+    "alt": "Ivory suit with a brown shirt and folded pocket square",
+    "width": 405,
+    "height": 720,
+    "pattern": "Plain",
+    "combination": "Two-piece suit"
+  },
+  {
+    "src": "/images/suits-blazers/suit-blue-textured-vest.jpeg",
+    "category": "suits-blazers",
+    "garment": "suit",
+    "alt": "Deep blue textured three-piece suit with a patterned tie",
+    "width": 736,
+    "height": 981,
+    "pattern": "Plain",
+    "combination": "Three-piece suit"
+  },
+  {
+    "src": "/images/suits-blazers/suit-brown-wide-leg.jpeg",
+    "category": "suits-blazers",
+    "garment": "suit",
+    "alt": "Brown three-piece suit with wide-leg trousers and a tonal tie",
+    "width": 736,
+    "height": 1104,
+    "pattern": "Plain",
+    "combination": "Three-piece suit"
+  },
+  {
+    "src": "/images/casual-wear/shirt-maroon-stripe.jpeg",
+    "category": "casual-wear",
+    "garment": "shirt",
+    "alt": "Maroon striped shirt with relaxed beige trousers",
+    "width": 736,
+    "height": 1097,
+    "pattern": "Stripe",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/casual-wear/shirt-brown-coord.jpeg",
+    "category": "casual-wear",
+    "garment": "shirt",
+    "alt": "Brown shirt with matching wide-leg trousers",
+    "width": 736,
+    "height": 981,
+    "pattern": "Plain",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/suits-blazers/blazer-blue-pinstripe-double.jpeg",
+    "category": "suits-blazers",
+    "garment": "blazer",
+    "alt": "Blue double-breasted pinstripe blazer with ivory trousers",
+    "width": 736,
+    "height": 1308,
+    "pattern": "Stripe",
+    "combination": "Blazer & trousers"
+  },
+  {
+    "src": "/images/casual-wear/shirt-white-resort.jpeg",
+    "category": "casual-wear",
+    "garment": "shirt",
+    "alt": "White open-collar shirt with matching ankle-length trousers",
+    "width": 736,
+    "height": 1308,
+    "pattern": "Plain",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/casual-wear/shirt-olive-cropped.jpeg",
+    "category": "casual-wear",
+    "garment": "shirt",
+    "alt": "Olive shirt with cropped white trousers and tan loafers",
+    "width": 683,
+    "height": 1024,
+    "pattern": "Plain",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/casual-wear/shirt-sage-pleats.jpeg",
+    "category": "casual-wear",
+    "garment": "shirt",
+    "alt": "Sage green shirt with pleated cream trousers",
+    "width": 736,
+    "height": 1104,
+    "pattern": "Plain",
+    "combination": "Shirt & trousers"
+  },
+  {
+    "src": "/images/casual-wear/shirt-sand-short-sleeve.jpeg",
+    "category": "casual-wear",
+    "garment": "shirt",
+    "alt": "Sand short-sleeve shirt with matching trousers",
+    "width": 736,
+    "height": 1308,
+    "pattern": "Plain",
+    "combination": "Shirt & trousers"
+  },
+  {
     "src": "/images/koti/koti-navy-white.jpeg",
     "category": "koti",
     "garment": "koti",

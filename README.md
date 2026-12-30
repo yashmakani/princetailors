@@ -30,4 +30,4 @@ Read [owner setup](docs/admin.md), [security and recovery](docs/phase-8.md) and 
 
 ## Customer tools
 
-The gallery renders the entire filtered list, using lazy-loaded images. The 38 extra editorial references in app/data/references.json are managed in the repository separately from the Supabase dashboard.
+The gallery renders the entire filtered list, using lazy-loaded images. The bundled editorial references in app/data/references.json are managed in the repository separately from the Supabase dashboard.
