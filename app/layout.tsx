@@ -3,12 +3,19 @@ import Analytics from "./analytics";
 const ga = process.env.GA_MEASUREMENT_ID;
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
-import "@fontsource-variable/bricolage-grotesque/standard.css";
+import localFont from "next/font/local";
 import "./globals.css";
 import "./finish.css";
 import "./individual.css";
 import Header from "./header";
 import { services, pages, ContactLinks } from "./site";
+
+const brandFont = localFont({
+  src: "../node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-standard-normal.woff2",
+  display: "swap",
+  weight: "200 800",
+  variable: "--brand-type",
+});
 
 export const metadata = {
   metadataBase: origin,
@@ -87,7 +94,7 @@ function ContactPickers() {
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className={brandFont.variable}>
       <body>
         <div className="site">
           <Business />

@@ -1,0 +1,21 @@
+name: Public site availability
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 * * * *'
+permissions: {}
+jobs:
+  availability:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      SITE: ${{ vars.SITE_ORIGIN || 'https://princetailors.vercel.app' }}
+    steps:
+      - name: Check pages and record response times
+        run: |
+          for path in / /gallery/ /contact/; do
+            curl --proto '=https' --max-time 25 --retry 1 --compressed -fsS -o page.html \
+              -w "$path HTTP %{response_code} TTFB %{time_starttransfer}s total %{time_total}s size %{size_download} bytes\n" "$SITE$path"
+            grep -q '<h1' page.html
+            grep -q 'A. Prince Tailors' page.html
+          done

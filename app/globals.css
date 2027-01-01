@@ -2,7 +2,7 @@
 @theme {
   --color-navy: #003172;
   --color-crimson: #a30f35;
-  --font-sans: "Bricolage Grotesque Variable", sans-serif;
+  --font-sans: var(--brand-type), sans-serif;
 }
 :root {
   --space: 48px;

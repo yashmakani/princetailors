@@ -23,7 +23,8 @@ function Media({ item, large = false }: { item: Look; large?: boolean }) {
         playsInline
         muted={!large}
         controls={large}
-        autoPlay={large}
+        width={item.width}
+        height={item.height}
         preload={large ? "metadata" : "none"}
         src={item.src}
       />
@@ -151,7 +152,12 @@ export default function Gallery({
         </p>
       )}
       {!results.length && (
-        <p>No matching designs. Try a different combination.</p>
+        <div className="py-8 text-center" role="status">
+          <p>{items.length ? "No designs match these filters." : "No designs are available right now."}</p>
+          {items.length ? (
+            <button className="text-link" onClick={() => change("")}>Show all designs</button>
+          ) : <a className="text-link" href="/contact/#booking">Ask about a garment</a>}
+        </div>
       )}
       <div className="masonry">
         {results.map((item) => (
@@ -165,7 +171,7 @@ export default function Gallery({
             <div>
               <span className="capitalize">{item.garment}</span>
               <button
-                aria-label={"Enquire about " + item.garment}
+                aria-label={"Enquire about " + item.alt}
                 onClick={() => show(item)}
               >
                 Enquire ↗

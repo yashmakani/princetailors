@@ -1,0 +1,61 @@
+name: Site quality
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '14 2 * * 1'
+permissions:
+  contents: read
+jobs:
+  staging:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PUBLIC_LAUNCH: 'false'
+      SITE_URL: https://staging.example.org
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm audit --omit=dev --audit-level=high
+      - run: node scripts/policies.mjs
+      - run: npm run build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install playwright==1.62.0
+      - run: python -m playwright install --with-deps chromium firefox webkit
+      - name: Test isolated build without production credentials
+        run: |
+          npm start -- --hostname 127.0.0.1 &
+          curl -fsS --retry 10 --retry-connrefused --retry-delay 2 http://127.0.0.1:3000/ -o /dev/null
+          TEST_OFFLINE=1 node scripts/audit.mjs http://127.0.0.1:3000
+          python scripts/browser-smoke.py
+  maintenance:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Scan repository files
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clamav
+          sudo systemctl stop clamav-freshclam || true
+          sudo freshclam
+          clamscan --recursive --infected --exclude-dir='^./\.git$' .
+      - run: git archive --format=zip -o "$RUNNER_TEMP/site.zip" HEAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site-source
+          path: ${{ runner.temp }}/site.zip
+          retention-days: 28

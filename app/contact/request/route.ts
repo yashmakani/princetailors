@@ -36,14 +36,15 @@ export async function POST(req: Request) {
   )
     return fail("Choose today or a future date.");
   if (configured) {
-    const { data } = await database().rpc("request_booking", {
+    const { data, error } = await database().rpc("request_booking", {
       person,
       phone,
       item,
       needed,
       note: note || null,
       ref: null,
-    });
+    }).abortSignal(AbortSignal.timeout(8000));
+    if (error) console.error("Booking service unavailable", error.code);
     if (data === "saved") return Response.json({ saved: true });
     if (data === "wait")
       return fail(

@@ -2,11 +2,19 @@ import type { Metadata } from "next";
 import { contacts, services, pages } from "./site";
 import copy from "./data/copy.json";
 
-export const origin = new URL(process.env.SITE_URL || "http://localhost:3000");
-export const live = process.env.PUBLIC_LAUNCH === "true";
+// Keep branch deployments out of search even when launch settings are inherited.
+const staging = process.env.VERCEL_ENV === "preview";
+const host = staging
+  ? process.env.VERCEL_URL
+  : process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
+export const origin = new URL(
+  process.env.SITE_URL || (host ? "https://" + host : "http://localhost:3000"),
+);
+export const live = !staging && process.env.PUBLIC_LAUNCH === "true";
 if (
   live &&
-  (origin.protocol !== "https:" ||
+  (!process.env.SITE_URL || origin.pathname !== "/" || origin.search || origin.hash ||
+    origin.username || origin.password || origin.protocol !== "https:" ||
     origin.hostname.endsWith(".chatgpt.site") ||
     origin.hostname === "localhost")
 )

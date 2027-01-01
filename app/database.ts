@@ -35,7 +35,7 @@ export async function catalog(db = database()): Promise<Catalog> {
     db.from("types").select().order("name"),
     db
       .from("designs")
-      .select()
+      .select("id,code,title,category,garment,alt,colours,pattern,combination,video,hidden,width,height,temporary,file")
       .order("created_at", { ascending: false })
       .order("code"),
   ]);
@@ -45,10 +45,10 @@ export async function catalog(db = database()): Promise<Catalog> {
     .map((d) => d.file)
     .filter((path) => !path.startsWith("/images/"));
   const links = new Map<string, string>();
-  if (files.length) {
+  for (let i = 0; i < files.length; i += 100) {
     const { data, error } = await db.storage
       .from("designs")
-      .createSignedUrls(files, 3600);
+      .createSignedUrls(files.slice(i, i + 100), 3600);
     if (error) throw Error("Storage unavailable");
     for (const f of data)
       if (f.path && f.signedUrl) links.set(f.path, f.signedUrl);
